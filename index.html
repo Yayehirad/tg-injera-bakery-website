@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TG Injera Bakery | Ethiopian Grocery</title>
+    <style>
+        /* CSS - The Design Styles matching the Business Card */
+        :root {
+            /* Colors extracted from the business card */
+            --red-primary: #D60000;         /* Bright Red for headlines */
+            --green-secondary: #008000;     /* Vibrant Green for main text */
+            --green-dark: #38761D;          /* Deep Green for footer/blocks */
+            --white: #ffffff;
+            --light-grey: #f0f0f0;
+            --text-dark: #333;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-grey);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header Section - Uses the dominant card colors */
+        header {
+            background-color: var(--white);
+            padding: 2rem 1rem;
+            border-bottom: 5px solid var(--green-dark);
+            text-align: center;
+        }
+
+        h1 { 
+            margin: 0; 
+            font-size: 2.8rem; 
+            color: var(--green-secondary); 
+            letter-spacing: -1px;
+        }
+
+        .tagline { 
+            font-size: 1.2rem; 
+            color: var(--red-primary); 
+            font-weight: bold;
+            margin-top: 0.5rem;
+        }
+        
+        /* Navigation (Using Green from the Card) */
+        nav {
+            background-color: var(--green-dark);
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1rem;
+            padding: 0.5rem 0;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--red-primary);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: var(--green-secondary); border-bottom: 2px solid var(--light-grey); padding-bottom: 0.5rem; }
+
+        /* Order Form & Buttons (Using Red and Green accents) */
+        form { display: flex; flex-direction: column; gap: 1rem; }
+        input, select, textarea {
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        button.btn-order {
+            background-color: var(--red-primary); /* Primary Call to Action in Red */
+            color: white;
+            border: none;
+            padding: 1rem;
+            font-size: 1.2rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button.btn-order:hover { background-color: #a30000; }
+
+        /* Specific style for the product header inside the order form */
+        .order-section-title {
+            color: var(--green-secondary); 
+            margin-top: 1.5rem; 
+            border-bottom: 1px dashed #eee; 
+            padding-bottom: 0.5rem;
+        }
+
+        /* Contact Info */
+        .contact-info { text-align: center; }
+        .contact-details { font-size: 1.1rem; margin: 0.5rem 0; }
+        .phone { color: var(--red-primary); font-size: 1.5rem; font-weight: bold; }
+        .address { 
+            background-color: var(--green-dark); 
+            color: var(--white); 
+            padding: 1rem; 
+            margin-top: 1rem; 
+            border-radius: 4px;
+        }
+        .map-link {
+            color: var(--white);
+            font-weight: bold;
+            display: block;
+            margin-top: 0.5rem;
+            text-decoration: underline;
+        }
+        
+        /* Footer (Matching the bottom green bar) */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--green-dark);
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 style="color: var(--red-primary);">TG INJERA BAKERY</h1>
+        <p class="tagline">ETHIOPIAN GROCERY WHOLESALE AND RETAIL</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Products</a>
+        <a href="#order">Order</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        
+        <div id="about" class="card">
+            <h2>Our Business</h2>
+            <p>TG Injera Bakery is your source for fresh, high-quality Injera and authentic Ethiopian grocery goods in Footscray. We cater to **Wholesale and Retail** customers, ensuring you have the freshest ingredients for your home or business.</p>
+        </div>
+
+        <div id="menu" class="card">
+            <h2>Products & Services</h2>
+            
+            <div class="menu-item">
+                <div>
+                    <strong>Injera (Freshly Baked)</strong>
+                    <br><small>We offer daily-baked, naturally fermented Injera, including 100% **Teff** (Gluten-Free) and our signature **Standard Blend** for wholesale and retail customers.</small>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <strong>Flours & Grains</strong>
+                    <br><small>Premium, imported ingredients essential for Ethiopian cooking, including various grades of Teff flour, Barley, Sorghum, and other whole grains.</small>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <strong>Spices & Traditional Utensils</strong>
+                    <br><small>A comprehensive selection of specialty spices (e.g., Berbere, Shiro powder, Mitmita), Kibe (clarified butter), Ethiopian coffee beans, and traditional kitchen equipment.</small>
+                </div>
+            </div>
+        </div>
+
+        <div id="order" class="card">
+            <h2>Place Your Injera Order 🍞</h2>
+            
+            <form id="injeraForm" onsubmit="handleOrder(event)">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" required placeholder="e.g. John Doe">
+                
+                <label for="mobileNumber">Customer Mobile Number (04XXXXXXXX):</label>
+                <input type="tel" id="mobileNumber" pattern="\d{10}" required placeholder="04XXXXXXXX">
+
+                <h3 class="order-section-title">Select Items & Quantities</h3>
+
+                <label for="qtyTeff">100% Teff Injera (Qty):</label>
+                <input type="number" id="qtyTeff" value="0" min="0" placeholder="0">
+                
+                <label for="qtyStandard">Standard Injera Blend (Qty):</label>
+                <input type="number" id="qtyStandard" value="0" min="0" placeholder="0">
+
+                <label for="notesFlours">Flours / Grains (Specify Item & Quantity, Optional):</label>
+                <textarea id="notesFlours" placeholder="e.g., 2kg Teff Flour (Dark), 1kg Barley."></textarea>
+
+                <label for="notesSpices">Spices / Utensils (Specify Item & Quantity, Optional):</label>
+                <textarea id="notesSpices" placeholder="e.g., 1 jar Berbere, 1 Coffee Pot (Jebena)."></textarea>
+
+                <label for="notes">Pickup Time / Special Notes:</label>
+                <textarea id="notes" placeholder="e.g. Picking up at 4pm today."></textarea>
+
+                <button type="submit" class="btn-order">Submit Order via WhatsApp</button>
+            </form>
+        </div>
+
+        <div id="contact" class="card contact-info">
+            <h2>Contact & Location</h2>
+            
+            <p class="contact-details">
+                **Orders & Pickups (WhatsApp)**
+                <br>
+                <span class="phone">📞 0404 408 272</span>
+            </p>
+            
+            <hr style="border-top: 1px dashed #ccc; width: 50%; margin: 1.5rem auto;">
+            
+            <p class="contact-details">
+                General Inquiries (From Business Card)
+                <br>
+                📞 **03 9996 9423**
+            </p>
+
+            <div class="address">
+                <p style="margin:0;">A: 63 Gordon St, Footscray VIC 3011</p>
+                <a href="https://maps.app.goo.gl/35uBwB4B8d4k35xSA" target="_blank" class="map-link">
+                    Click for Directions on Google Maps
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© Since 2022 TG Injera Bakery. Built to match your branding.</p>
+    </footer>
+
+    <script>
+        // JavaScript - The Functionality
+        const BUSINESS_PHONE_AU = "61404408272"; 
+
+        function handleOrder(e) {
+            e.preventDefault(); 
+
+            // 1. Get required customer details
+            const name = document.getElementById('name').value;
+            const mobile = document.getElementById('mobileNumber').value;
+            const specialNotes = document.getElementById('notes').value;
+
+            // Basic Mobile Number Validation
+            if (!/^\d{10}$/.test(mobile)) {
+                alert("Please enter a valid 10-digit mobile number (e.g., 04XXXXXXXX).");
+                return;
+            }
+
+            // 2. Get product quantities
+            const qtyTeff = parseInt(document.getElementById('qtyTeff').value) || 0;
+            const qtyStandard = parseInt(document.getElementById('qtyStandard').value) || 0;
+            const notesFlours = document.getElementById('notesFlours').value.trim();
+            const notesSpices = document.getElementById('notesSpices').value.trim();
+            
+            let orderDetails = "";
+            let totalItems = 0; // Use to check if the cart is empty
+
+            // Compile ordered Injera items
+            if (qtyTeff > 0) {
+                orderDetails += `\n* Injera (100% Teff): ${qtyTeff} items`;
+                totalItems += qtyTeff;
+            }
+            if (qtyStandard > 0) {
+                orderDetails += `\n* Injera (Standard): ${qtyStandard} items`;
+                totalItems += qtyStandard;
+            }
+            
+            // Compile Grocery/Other items
+            if (notesFlours.length > 0) {
+                orderDetails += `\n\n* Flours/Grains Request:\n${notesFlours}`;
+                totalItems += 1; // Count as one distinct request
+            }
+            if (notesSpices.length > 0) {
+                orderDetails += `\n\n* Spices/Utensils Request:\n${notesSpices}`;
+                totalItems += 1; // Count as one distinct request
+            }
+
+            // Check if any product was selected
+            if (totalItems === 0) {
+                alert("Please enter a quantity for at least one Injera item or specify your request for Flours/Spices.");
+                return;
+            }
+
+            // 3. Create a detailed message
+            const message = `*NEW MULTI-ITEM ORDER from Web App*
+        
+- Name: ${name}
+- Customer Mobile: ${mobile}
+- Total Item Types Requested: ${totalItems}
+---------------------------
+*Order Details:*${orderDetails}
+---------------------------
+*Pickup Time / Notes:* ${specialNotes || 'None specified'}`;
+
+            // 4. Open WhatsApp with the message pre-filled
+            const whatsappUrl = `https://wa.me/${BUSINESS_PHONE_AU}?text=${encodeURIComponent(message)}`;
+            
+            if(confirm(`Ready to submit your multi-item order details to 0404 408 272 via WhatsApp?`)) {
+                window.open(whatsappUrl, '_blank');
+            }
+        }
+    </script>
+</body>
+</html>
